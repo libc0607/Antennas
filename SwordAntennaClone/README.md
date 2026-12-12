@@ -7,6 +7,8 @@ Huge thanks to Maple Wireless as they open-sourced such a good design.
 
 ![img_SwordAntennaClone_5G2_5G7_6G2](img_SwordAntennaClone_5G2_5G7_6G2.jpg)  
 
+![img_SwordAntennaClone_5G7_twin](img_5g7_twin/photo.png)  
+
 Please read [Notes about original design](orig_5G2_notes/README.md) for why I made another tuning instead of using the zero at 5.9GHz in the original design.  
 
 ## Design Files
@@ -14,6 +16,7 @@ Please read [Notes about original design](orig_5G2_notes/README.md) for why I ma
 `PCB*/ProDoc*.epro2`: Use 嘉立创EDA专业版 (EasyEDA PRO) to import it, then modify (**ONLY** use it when you need to bypass the free sample's similarity check in JLCPCB; **DO NOT TOUCH the copper & board outline**, just add some small silk on the edge)   
   
 `5G7` PCB Size: `12.0mm * 88.0mm * 1.0mm` (SMA not included)  
+`5G7 Twinblade` PCB Size: `12.0mm * 170.0mm * 1.0mm` (SMA not included)  
 `6G2` PCB Size: `12.0mm * 81.8mm * 1.0mm` (SMA not included) 
 
 The connector in the image above is `SMA-JE`. It should be soldered to the bottom layer (the side with GND copper; or check the 3D model in EasyEDA), then trim the pin to flatten.  
@@ -38,7 +41,7 @@ Better choose channels in the middle, like 6.1G\~6.3G for the 6G2, and 5.5G\~5.7
 For Wi-Fi 6e/7/..., LiteVNA's harmonic mode gives rough estimations above 6.3GHz... yes, but better than nothing.  
 
 **Disclaimer**: 
-1. The FR-4 permittivity and/or PCB thickness may vary in different batches, and the center frequency may change by +-100MHz.   
+1. The FR-4 permittivity and/or PCB thickness may vary in different batches and at different temperatures, and the center frequency may change by +-100MHz. Air humidity will also have an effect.   
 2. The `5G7` variant has a good S11 in `4.9GHz~5.5GHz`; same as `6G2` in `5.5GHz~5.8GHz`. But it's only the **Impedance Bandwidth**, not the Radiation Bandwidth. It's not designed to radiate here. 
 3. There's no measured data on radiation efficiency and radiation pattern, because I have no anechoic chamber (.  
 4. The S11 and VSWR performance above 6.3GHz of the 6G2 variant was measured by LiteVNA's harmonic mode, so it looks a bit noisy...  

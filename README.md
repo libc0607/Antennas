@@ -9,6 +9,7 @@ All designs are based on JLCPCB's FR-4 substrate to lower the cost.
 |Design|Band|Directional|Realized Gain|Polarization|Air/Ground|
 |---|---|---|---|---|---|
 |SwordAntennaClone 5G7|5.5GHz~5.85GHz|Omni (donut)|~4dBi|Linear|Both|
+|SwordAntennaClone 5G7 Twinblade|5.5GHz~5.85GHz|Omni (donut(pressed))|5~7dBi|Linear|Both|
 |SwordAntennaClone 6G2|5.9GHz~6.4GHz|Omni (donut)|~4dBi|Linear|Both|
 |10.1109_TAP.2014.2323412_Clone 5G7 LHCP|5.5GHz~5.9GHz|Omni (HALF donut)|~1dBi|LHCP|Ground|
 |10.1109_TAP.2014.2323412_Clone 5G7 RHCP|5.5GHz~5.9GHz|Omni (HALF donut)|~1dBi|RHCP|Ground|

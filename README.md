@@ -3,6 +3,8 @@
 Learning antenna design as an FPV hobbyist before AI ruins every joy.  
 And one step ahead, prepare for digital FPV on the 6 GHz band.  
 
+I suggest to read Maarten Baert's blog for some basic concepts on antennas: [Polarization](https://www.maartenbaert.be/antennas/polarization/), [Directivity](https://www.maartenbaert.be/antennas/directivity/), and [Measurements](https://www.maartenbaert.be/antennas/measurements/).   
+
 Each folder contains at least one design; click for details.  
 All designs are based on JLCPCB's FR-4 substrate to lower the cost.  
 
